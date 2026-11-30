@@ -38,7 +38,7 @@
    English — so you can add the language and translate gradually.
    ========================================================================== */
 
-const LANGS = ['en', 'nl', 'sv'];
+const LANGS = ['en', 'nl', 'sv', 'uk'];
 // Example with a third language added, for when you're ready — swap the line
 // above for this one and follow steps (b) and (c) above:
 // const LANGS = ['en', 'nl', 'sv'];
@@ -57,21 +57,66 @@ const LANGS = ['en', 'nl', 'sv'];
      miscellaneous: { nl: { text: 'Diversen', size: 40 } },
    -------------------------------------------------------------------------- */
 const I18N_LABELS = {
-  // Keep Dutch and Swedish entries paired for every label.
-  // right alongside its `nl: { text: '' }` — e.g.:
-  //   libraryTitle: { nl: { text: '' }, sv: { text: '' } },
-  libraryTitle:    { nl: { text: 'De Bibliotheek', size: '30'}, sv: {text: 'Biblioteket'}},
-  libraryTagline:  { nl: { text: 'Het volledige archief' }, sv: {text: 'Det kompletta arkivet'}},
-  coding:          { nl: { text: 'Coderen' }, sv: {text: 'Kodning'}},
-  drawnBy:         { nl: { text: 'Illustraties van Neekey', size: 24 }, sv: { text: 'Illustrationer av Neekey', size: 24 }},
-  projectsHeading: { nl: { text: 'Projecten' }, sv: {text: 'Projekt'}},
-  byAuthor:        { nl: { text: 'Door: Lucas Bouwmeester', size: 27 }, sv: { text: 'Av: Lucas Bouwmeester', size: 27 }},
-  animations:      { nl: { text: 'Animaties' }, sv: {text: 'Animationer'}},
-  miscellaneous:   { nl: { text: 'Diversen' }, sv: {text: 'Diverse'}},
-  featured:        { nl: { text: '*Uitgelicht*' }, sv: {text: '*Utvald*'}},
-  contactPersonal: { nl: { text: '(Persoonlijke) E-mail'}, sv: { text: '(Privat) E-post'}},
-  contactOnline:   { nl: { text: '(Online RP) E-mail'}, sv: { text: '(Online-rollspel) E-post'}},
-  contactGithub:   { nl: { text: 'Github'}, sv: { text: 'Github'}},
+  libraryTitle: {
+    nl: { text: 'De Bibliotheek', size: '30' },
+    sv: { text: 'Biblioteket' },
+    uk: { text: 'Бібліотека' }
+  },
+  libraryTagline: {
+    nl: { text: 'Het volledige archief' },
+    sv: { text: 'Det kompletta arkivet' },
+    uk: { text: 'Повний архів' }
+  },
+  coding: {
+    nl: { text: 'Coderen' },
+    sv: { text: 'Kodning' },
+    uk: { text: 'Програмування' }
+  },
+  drawnBy: {
+    nl: { text: 'Illustraties van Neekey', size: 24 },
+    sv: { text: 'Illustrationer av Neekey', size: 24 },
+    uk: { text: 'Ілюстрації Neekey', size: 24 }
+  },
+  projectsHeading: {
+    nl: { text: 'Projecten' },
+    sv: { text: 'Projekt' },
+    uk: { text: 'Проєкти' }
+  },
+  byAuthor: {
+    nl: { text: 'Door: Lucas Bouwmeester', size: 27 },
+    sv: { text: 'Av: Lucas Bouwmeester', size: 27 },
+    uk: { text: 'Автор: Lucas Bouwmeester', size: 27 }
+  },
+  animations: {
+    nl: { text: 'Animaties' },
+    sv: { text: 'Animationer' },
+    uk: { text: 'Анімації' }
+  },
+  miscellaneous: {
+    nl: { text: 'Diversen' },
+    sv: { text: 'Diverse' },
+    uk: { text: 'Різне' }
+  },
+  featured: {
+    nl: { text: '*Uitgelicht*' },
+    sv: { text: '*Utvald*' },
+    uk: { text: '*Рекомендоване*' }
+  },
+  contactPersonal: {
+    nl: { text: '(Persoonlijke) E-mail' },
+    sv: { text: '(Privat) E-post' },
+    uk: { text: '(Особиста) електронна пошта' }
+  },
+  contactOnline: {
+    nl: { text: '(Online RP) E-mail' },
+    sv: { text: '(Online-rollspel) E-post' },
+    uk: { text: '(Онлайн рольова гра) електронна пошта' }
+  },
+  contactGithub: {
+    nl: { text: 'Github' },
+    sv: { text: 'Github' },
+    uk: { text: 'GitHub' }
+  },
 };
 
 /* --------------------------------------------------------------------------
@@ -112,6 +157,23 @@ const I18N_PROJECTS = {
 
     Även om projektet var något av ett experiment för mig är jag nöjd med slutresultatet.`, 
     links: ['Live-webbplats', 'Github']},
+
+      uk: {
+      title: 'Бібліотека',
+      type: 'Творчість – Архів – ШІ',
+      status: 'Завершено та підтримується',
+      date: 'Вересень 2026',
+      group: 'Neekey: Ілюстрації – Я: Програмування та дизайн',
+      duration: 'Ілюстрації: 12 днів – Програмування: 1 день',
+      description: `
+На початку серпня 2026 року я зрозумів, що мені потрібна окрема сторінка з усіма моїми проєктами, оскільки сторінка в моєму портфоліо вже давно застаріла. Я попросив свою подругу Neekey розробити дизайн бібліотеки та створити ілюстрації для цієї сторінки. Коли вона завершила роботу над ілюстраціями, я зміг зайнятися останніми деталями та втілити проєкт у життя.
+
+Уперше я вирішив довірити більшу частину програмування штучному інтелекту, головним чином через брак вільного часу. Я не є великим прихильником ШІ, тому хотів повністю залишити творчу частину проєкту, особливо дизайн, у власних руках. Переважно я використовував ШІ для оптимізації, адаптивності та деяких технічних аспектів реалізації.
+
+Хоча цей проєкт був для мене певним експериментом, я задоволений кінцевим результатом.`,
+      links: ['Відкрити сайт', 'GitHub']
+    }
+
   },
 
   cursor:     { 
@@ -126,7 +188,21 @@ const I18N_PROJECTS = {
     För min sista kurs inom inriktningen mjukvaruutveckling skulle jag skriva en uppsats och skapa en webbplats kopplad till uppsatsens ämne.
 
     På webbplatsen kan man anpassa olika delar av en fiktiv tidning, som samtidigt fungerar som en interaktiv genomgång. Via inställningsmenyn – som nås genom den röda knappen – kan man ändra olika aspekter av tidningen och utforska hur den fungerar. `, 
-    links: ['Live-webbplats', 'Forskningsuppsats', 'Github'] } 
+    links: ['Live-webbplats', 'Forskningsuppsats', 'Github'] },
+
+    uk: {
+      title: 'Дослідження курсора',
+      type: 'Дослідницька робота – Експозиція – Інтерактивність',
+      status: 'Завершено',
+      date: 'Червень 2026',
+      group: 'Індивідуальний',
+      duration: '1 місяць',
+      description: `
+Для останнього заняття зі спеціалізації розробки програмного забезпечення мені потрібно було написати дослідницьку роботу та створити вебсайт, пов'язаний із темою цієї роботи.
+
+На вебсайті можна змінювати різні елементи вигаданої газети, яка водночас слугує інтерактивним посібником. За допомогою червоної кнопки можна відкрити меню налаштувань, де доступні різні параметри газети та можливість дослідити принцип її роботи.`,
+      links: ['Відкрити сайт', 'Дослідницька робота', 'GitHub']
+    }
   },
 
   undercurrentOfNoy: {
@@ -149,6 +225,17 @@ const I18N_PROJECTS = {
       duration: 'Pågående',
       description: `
       Just a Little Undercurrent of Noy är ett klassiskt textbaserat RPG kombinerat med ASCII-grafik. Projektet känns speciellt tack vare sin originalitet och funktioner som man sällan stöter på. Det innehåller VoIP, uppdrag, en berättelse och mer.`
+    },
+
+        uk: {
+      title: 'Just a Little Undercurrent of Noy',
+      type: 'RPG – ASCII – VoIP – Риболовля',
+      status: 'У розробці',
+      date: 'Жовтень 2026 → дотепер',
+      group: 'Silte: Музичний продюсер – Я: Розробник',
+      duration: 'У процесі',
+      description: `
+Just a Little Undercurrent of Noy — це класична текстова RPG, поєднана з ASCII-графікою. Проєкт вирізняється своєю оригінальністю та функціями, які нечасто зустрічаються в подібних іграх. Він містить VoIP, завдання, сюжетну лінію та багато іншого.`
     }
   },
 
@@ -173,6 +260,24 @@ const I18N_PROJECTS = {
 
     Projektet var roligt och gick snabbt att genomföra. Jag tror att jag lade ungefär tre timmar på själva programmeringen, följt av ytterligare tre timmar med karaoke under den där natten då vi satt uppe och jobbade.`, 
     links: ['Live-webbplats', 'Github']},
+
+     uk: {
+      title: 'Система Нен із HxH',
+      type: 'Backend – Генератор випадкових значень – HxH',
+      status: 'Завершено',
+      date: 'Червень 2026',
+      group: 'Індивідуальний',
+      duration: '1 повна ніч',
+      description: `
+Для мого фінального завдання з TypeScript у мене було два варіанти: виконати завдання, підготовлене викладачами, або запропонувати власну ідею. Якщо моя пропозиція була б достатньо хорошою, я міг би створити власний проєкт. Скажімо так: презентація пройшла успішно, і в результаті я створив саме це.
+
+Я відтворив систему сил із *Hunter x Hunter*, відому як «Нен». Коротке пояснення: коли персонаж у *HxH* опановує Нен, він належить до одного з шести типів. П'ять із них є основними, а шостий — Спеціалізація — призначений для здібностей, які не вписуються в інші категорії.
+
+Також можна побачити, які типи межують із твоїм власним. Хоча ти можеш використовувати здібності суміжних типів, зазвичай ти менш ефективний у них, ніж у своєму основному типі.
+
+Це був цікавий проєкт, який мені вдалося досить швидко завершити. Думаю, на саме програмування я витратив приблизно три години, а потім ще три години співав караоке під час нічної роботи.`,
+      links: ['Відкрити сайт', 'GitHub']
+    }
   },
 
   lypmy:      { 
@@ -195,7 +300,25 @@ const I18N_PROJECTS = {
     Jag arbetar främst med frontend-utveckling, särskilt UI/UX, responsivitet och tillgänglighet. En funktion jag är särskilt nöjd med är systemet för versionsinformation (patch notes), som gör att både vi och användarna kan hålla koll på nyligen lanserade ändringar och uppdateringar.
 
     En kul detalj: namnet LYMPY står för ”Lucas, Your Parents Miss You” (Lucas, dina föräldrar saknar dig). Sophie tyckte att det vore roligt att anspela på anledningen till att jag fick idén från början: jag hade flyttat utomlands för min praktik.  `, 
-    links: ['Live-webbplats', 'Github']}  
+    links: ['Live-webbplats', 'Github']},
+
+     uk: {
+      title: 'LYPMY',
+      type: 'Застосунок – UI/UX – Чат-платформа – Соціальна взаємодія',
+      status: 'Не завершено та в розробці',
+      date: 'Вересень 2026 → дотепер',
+      group: 'Sophie: Backend – Я: Frontend та дизайн',
+      duration: 'У процесі',
+      description: `
+LYMPY — це чат-платформа, яка заохочує людей активно ділитися тим, чим вони займалися протягом тижня. Ідея проста: потрібно щотижня завантажувати від 2 до 5 фотографій для кожного групового чату, у якому ти береш участь. Після завершення тижневого дедлайну фотографії об'єднуються в колаж, який публікується в груповому чаті, щоб усі могли його побачити.
+
+Але є одна умова: потрібно справді ділитися фотографіями. Якщо цього не зробити, ти втрачаєш доступ до групового чату на цей тиждень. Мета полягає в тому, щоб заохочувати людей по-справжньому взаємодіяти одне з одним, а не дозволяти розмовам поступово згасати.
+
+Я переважно працюю над frontend-частиною, особливо над UI/UX, адаптивністю та доступністю. Одна з функцій, якою я особливо задоволений, — система «patch notes», що дозволяє як нам, так і користувачам відстежувати нові зміни та оновлення.
+
+Цікавий факт: назва LYMPY розшифровується як "Lucas, Your Parents Miss You" (Лукасе, твої батьки сумують за тобою). Sophie здалося кумедним згадати причину, через яку я спочатку придумав цю ідею: я переїхав за кордон на час стажування.`,
+      links: ['Відкрити сайт', 'GitHub']
+    }
   },
 
   azurae:     { 
@@ -214,7 +337,23 @@ const I18N_PROJECTS = {
     Själva myten är ofullbordad eftersom jag nådde ordgränsen innan jag hann utveckla berättelsen fullt ut.
 
     För kursen behövde jag göra efterforskningar kring ett historiskt ämne med koppling till myter som jag fann intressant. Jag valde att i första hand fokusera på ursprunget och historien bakom de sju dödssynderna, vilket blev en av de främsta inspirationskällorna till både myten och webbapplikationen.`, 
-    links: ['Live-webbplats', 'Forskningsuppsats', 'Github'] } 
+    links: ['Live-webbplats', 'Forskningsuppsats', 'Github'] },
+
+    uk: {
+      title: 'Історія Azurae',
+      type: 'Історія – Міф – Книга',
+      status: 'Не завершено',
+      date: 'Листопад 2025',
+      group: 'Індивідуальний',
+      duration: '2 тижні',
+      description: `
+Історія Azurae — це вебзастосунок, заснований на міфі, який я написав для уроку англійської мови. Спочатку це був цікавий побічний проєкт, над яким я працював паралельно з основним завданням. Зрештою, після завершення дедлайну я відклав його, оскільки того, що я вже встиг зробити, було достатньо для виконання завдання.
+
+Сам міф так і залишився незавершеним, оскільки я досяг обмеження за кількістю слів, перш ніж зміг повністю розкрити історію.
+
+Для уроку мені потрібно було дослідити історичну тему, пов'язану з міфами, яка мене зацікавила. Я вирішив зосередитися переважно на походженні та історії семи смертних гріхів. Це стало одним із головних джерел натхнення як для самого міфу, так і для вебзастосунку.`,
+      links: ['Відкрити сайт', 'Дослідницька робота', 'GitHub']
+    }
   },
 
   gachiakuta: { 
@@ -229,7 +368,21 @@ const I18N_PROJECTS = {
     Gachiakuta är en anime- och mangaserie som har blivit ganska populär på sistone. Jag hittade konceptet och designen för ett Gachiakuta-fightingspel på nätet och bestämde mig för att försöka återskapa dess gränssnitt.
 
     Jag minns inte så många detaljer från själva programmeringen, eftersom jag var helt sömnlös... Det jag däremot minns är att jag behövde lära mig en hel del under den där natten för att kunna utveckla det. Jag fick också försöka återskapa designbilderna och ta skärmdumpar av olika delar från konceptet, vilket var en intressant process.`, 
-    links: ['Live-webbplats', 'Github', 'Konceptidé']}  
+    links: ['Live-webbplats', 'Github', 'Konceptidé']},
+
+        uk: {
+      title: 'Гра Gachiakuta',
+      type: 'Frontend – UI/UX – Дизайн файтинг-ігор',
+      status: 'Не завершено',
+      date: 'Листопад 2025',
+      group: 'Індивідуальний',
+      duration: '1 повна ніч',
+      description: `
+Gachiakuta — це аніме та манґа, які останнім часом стали досить популярними. Я натрапив в інтернеті на концепцію та дизайн файтингу за мотивами Gachiakuta й вирішив спробувати відтворити його frontend.
+
+Я не дуже добре пам'ятаю деталі програмування, оскільки майже не спав... Проте я пам'ятаю, що тієї ночі мені довелося вивчити багато нового, щоб реалізувати проєкт. Також потрібно було відтворити зображення з дизайну та використовувати багато скриншотів концепції. Це був цікавий процес.`,
+      links: ['Відкрити сайт', 'GitHub', 'Ідея концепції']
+    }
   },
 
   neocity:    {
@@ -256,7 +409,27 @@ const I18N_PROJECTS = {
   Jag lärde mig mycket av detta projekt som i praktiken genomfördes på en dag. Det var första gången jag använde React, och till en början tyckte jag att det kändes helt onödigt. Men efter att ha arbetat med det i nästan en hel dag började jag verkligen uppskatta det, och numera använder jag React flitigt. Jag lärde mig också att man inte bör rita saker med hjälp av CSS-ramar – och framför allt att man bör påbörja stora projekt långt tidigare än 1,5 dagar före deadline.
 
   En liten notering: Neocity-li står för "Neocity Light", och stadens känsla är starkt inspirerad av ett av mina absoluta favoritspel, Stray.  `, 
-  links: ['Live-webbplats', 'Github']}  
+  links: ['Live-webbplats', 'Github']},
+  
+   uk: {
+      title: 'Neocity-li',
+      type: 'Full-stack – Neocity – Інтерактивність – API',
+      status: 'Завершено',
+      date: 'Червень 2026',
+      group: 'Індивідуальний',
+      duration: 'Дизайн: 3 години – Програмування: 19 годин',
+      description: `
+Для предмета «Interface» ми мали створити великий фінальний проєкт, над яким працювали протягом усіх чотирьох семестрів. Ідея полягала в тому, щоб об'єднати знання, отримані в різних частинах навчальної програми, в одному великому проєкті.
+
+Тепер, коли ти знаєш контекст, розповім, як НЕ варто працювати над проєктом. Попри те, що в нас було дев'ять місяців, я почав працювати над ним лише за два дні до дедлайну. Передостаннього дня я розробив дизайн Neocity. В останній день мені довелося програмувати дев'ятнадцять годин поспіль, зробивши лише одну коротку перерву.
+
+Попри це, я дуже задоволений кінцевим результатом, навіть якщо деякі використані мною методи програмування були абсолютно нелогічними. Наприклад, контури будинків створені за допомогою SCSS-блоків і рамок, а API ресторану пропрацював лише один день, перш ніж перестав працювати.
+
+Я багато чого навчився завдяки цьому одноденному проєкту. Це був мій перший досвід роботи з React, і спочатку я вважав його абсолютно непотрібним. Але після майже цілого дня роботи з ним я почав дуже цінувати цю технологію і тепер використовую React набагато частіше. Також я зрозумів, що не варто малювати фігури за допомогою CSS-рамок — і, що ще важливіше, великі проєкти потрібно починати набагато раніше, ніж за півтора дня до дедлайну.
+
+Невелике пояснення: Neocity-li означає "Neocity Light", а атмосфера міста значною мірою натхненна однією з моїх найулюбленіших ігор — Stray.`,
+      links: ['Відкрити сайт', 'GitHub']
+    }
   },
 
   lifestyle:  { 
@@ -269,6 +442,19 @@ const I18N_PROJECTS = {
     En liten animation som jag gjorde till en kreativ uppgift i kursen ”Lifestyle”. När det gäller kreativa uppgifter där jag själv får bestämma vad jag vill skapa, väljer jag oftast att göra animationer.
 
     Tanken bakom berättelsen var att även om man inte har lust att göra något, kan det göra livet mycket roligare om man ändå bestämmer sig för att genomföra det. Det framgår dock inte riktigt av animationen, eftersom den inte är färdigställd. Jag tyckte helt enkelt att det var väldigt roligt att skapa den. ` },
+
+     uk: {
+      title: 'Анімація Lifestyle',
+      type: 'Анімація з 3 кадрів',
+      status: 'Не завершено',
+      date: 'Червень 2026',
+      group: 'Індивідуальний',
+      duration: '7 годин',
+      description: `
+Коротка анімація, яку я створив для творчого завдання з предмета «Lifestyle». Коли мені дають творчі завдання, у яких я можу самостійно вирішувати, що створювати, я найчастіше обираю анімацію.
+
+Ідея історії полягала в тому, що навіть якщо тобі чогось не хочеться робити, іноді достатньо змусити себе спробувати, щоб зробити своє життя набагато цікавішим. Проте в самій анімації це не дуже помітно, оскільки вона ще не завершена. Мені просто дуже сподобалося працювати над нею.`
+    }
   },
 
   metrohall:  { 
@@ -280,7 +466,20 @@ const I18N_PROJECTS = {
     sv: { title: 'Sekvensen i Metro Hall', type: 'Animation med 8 bildrutor', status: 'Oavslutat', date: 'December - 2025', group: 'Individuellt', duration: '14 timmar', description: `
     En liten animation jag gjorde när jag behövde en paus från programmeringen under skoltid.
 
-    Ja, jag vet att pommes fritesen är alldeles för billiga.  `} 
+    Ja, jag vet att pommes fritesen är alldeles för billiga.  `},
+
+     uk: {
+      title: 'Сцена Metro Hall',
+      type: 'Анімація з 8 кадрів',
+      status: 'Не завершено',
+      date: 'Грудень 2025',
+      group: 'Індивідуальний',
+      duration: '14 годин',
+      description: `
+Невелика анімація, яку я створив, коли під час навчання в школі захотів зробити перерву від програмування.
+
+Так, я знаю, що картопля фрі коштує набагато дешевше, ніж мала б.`
+    }
     
     },
 
@@ -294,6 +493,13 @@ const I18N_PROJECTS = {
     sv: { title: 'CV', description: `
      Ta en titt på mitt CV och få en snabb överblick över mina färdigheter och erfarenheter! `, 
       links: ['Titta på det nederländska CV:t', 'Titta på det engelska CV:t'] }, 
+
+      uk: {
+      title: 'Резюме',
+      description: `
+Переглянь моє резюме та швидко ознайомся з моїми навичками й досвідом!`,
+      links: ['Переглянути резюме нідерландською', 'Переглянути резюме англійською']
+    }
   },
 
 
@@ -373,6 +579,52 @@ Här är några roliga fakta, planer och erfarenheter som jag vill dela med mig 
 
 • Kul detalj: på första sidan snöar det. Eller det var i alla fall så jag tänkte att folk skulle uppfatta det. De flesta trodde snarare att det var aska från lägerelden. Jag lät det vara så, eftersom jag tycker att det fina med kreativa miljöer är att människor kan se saker på sitt eget sätt.`, 
     links: ['Live-webbplats', 'Github', 'ASCII', 'Liminal', 'Ninjago: Monstrosity' ]}  ,
+
+      uk: {
+      title: 'Сайт-портфоліо',
+      type: 'Frontend – Інтерактивність – ASCII – Мистецтво',
+      status: 'Не завершено',
+      date: 'Лютий 2026 → Травень 2026',
+      group: 'Індивідуальний',
+      duration: 'Майже 250 годин',
+      description: `
+Мій сайт-портфоліо — це найбільший проєкт, який я коли-небудь розробляв. Причиною його створення стало те, що мій наставник наполегливо рекомендував мені зробити вебсайт про себе. Це мало полегшити пошук місця для стажування.
+
+Чомусь мені здалося чудовою ідеєю не створювати традиційне портфоліо, а натомість зробити щось креативне, зосереджене на взаємодії та розповіді історії. Це означало, що окрім програмування, мені потрібно було розробити дизайн, з яким відвідувачі могли б взаємодіяти, а також основну сюжетну лінію, яку вони могли б досліджувати. До речі, варто згадати, що я вирішив не використовувати в усьому проєкті жодного зображення. Натомість я хотів застосувати ASCII-графіку й вважав, що було б вражаюче використати виключно цей формат. Однак ця ідея виявилася далеко не найкращою.
+
+Щодо дизайну та сюжету, я майже нічого не планував, тому вирішив просто імпровізувати. Я записав кілька основних ідей і зробив начерки кожної сторінки. Я обрав повністю чорно-білу палітру, натхненну короткою анімацією "Ninjago: Monstrosity". Посилання на неї можна знайти нижче.
+
+У цій анімації головний герой опинився в «покинутому місці» після події, яка змінила весь світ. Оскільки я завжди захоплювався жанром жахів «Liminal», я вирішив побудувати основний механізм переміщення на концепції «no-clipping».
+
+На основі цього натхнення сюжет мого портфоліо сформувався таким чином: у створеному мною світі ти подорожуєш різними світами, щоб відкривати нові місця. Головний герой — тобто я — мандрує цими світами, намагаючись знайти дорогу додому, а ти як користувач вирішуєш, куди нам вирушити.
+
+Дизайн порталів до інших світів був справді крутим. Деякі з них були очевидними, наприклад двері, тоді як інші було набагато важче знайти. Щоб переміститися, потрібно було натиснути на портал, а компас показував, чи можна з поточного місця потрапити до нового світу.
+
+І ще дещо: усі зображення були створені у форматі ASCII, який я повинен був самостійно розробити та оформити. Одна з причин, чому цей проєкт зайняв так багато часу, полягає в тому, що щонайменше третину часу я витратив просто на введення ASCII-символів...
+
+На жаль, мені так і не вдалося завершити цей проєкт. У мене було ще багато планів, але зрештою мені забракло часу.
+
+Я багато чого навчився завдяки цьому проєкту. Робота без зображень була справжнім випробуванням, але я навчився правильно використовувати "pre" та "clamp" — знання, які й досі застосовую в багатьох проєктах. Також я навчився створювати ASCII-графіку та працювати з ASCII-компіляторами, хоча не планую активно використовувати ASCII у майбутньому.
+
+Але найважливіше, чого я навчився, — якщо ти захоплений проєктом, потрібно регулярно приділяти йому час. У мене багато ідей і планів для проєктів та інших речей, але часто я їх не завершую, бо боюся зробити щось неправильно або не встигнути. Я зрозумів, що коли починаєш щось нове, неминуче стикаєшся з труднощами, і це цілком нормально. Хоча я від самого початку знав, що, найімовірніше, не зможу завершити цей проєкт, я все одно був задоволений тим, що мені вдалося створити.
+
+Коротко кажучи: якщо хочеш пишатися чимось, просто почни працювати над цим і присвяти цьому необхідний час. Зрештою ти завжди зможеш згадувати про це з усмішкою.
+
+Ось кілька цікавих фактів, планів і вражень, якими я хочу поділитися:
+
+• Увесь світ називається "The World of Realms". Ідея полягала в тому, що всі світи існують на одній планеті, але кожен із них трохи відрізняється від інших, причому з часом ці відмінності стають надзвичайно великими. Портали переносять тебе не в інший мультивсесвіт, а на інший рівень тієї самої планети. Я пишу цей опис через сім місяців після початку роботи над портфоліо й помічаю, що ця ідея дуже нагадує фільм "The Backrooms" від Kane Parsons.
+
+• У цих світах насправді існує система сил. Якщо уважно придивитися до компаса, можна помітити, що він має дуже складний дизайн. Насправді компас виконував роль магічного кола для системи сил. ПЕРЕВІР СВІЙ СКЕТЧБУК, КОЛИ БУДЕШ УДОМА, LUCAS!
+
+• Під час розробки я одного разу натрапив на настільки серйозну помилку, що витратив шість годин на її виправлення. І знаєш, у чому була проблема? Я використав неправильні дужки в якомусь випадковому рядку...
+
+• Також ми з моїм найкращим другом витратили п'ять годин на виправлення всіх граматичних помилок. Дякую, Alex.
+
+• Спочатку я планував зробити портфоліо частиною більшого вебсайту. На ньому мав бути розділ під назвою "Crossroad-1". Звідти можна було б обрати один із трьох різних світів. Першим був будинок "I Want You for the Company", який мав вести до розділу сайту про стажування. Другий світ називався "Realm of Monsters". Я планував створити короткий анімаційний фільм про потрапляння до нього, але не просунувся далі розкадрування. Третій світ називався "The BeforeRealm" і мав вести до крижаного лабіринту.
+
+• Цікавий факт: на першій сторінці йде сніг. Принаймні саме так я хотів, щоб люди це сприймали. Проте більшість вважала, що це попіл від багаття. Я залишив усе як є, оскільки вважаю, що краса творчих середовищ полягає саме в тому, що кожен може бачити в них щось своє.`,
+      links: ['Відкрити сайт', 'GitHub', 'ASCII', 'Liminal', 'Ninjago: Monstrosity']
+    }
   },
 
   ikea:      { 
@@ -387,7 +639,21 @@ Här är några roliga fakta, planer och erfarenheter som jag vill dela med mig 
     En webbplats med partyminispel på Ikea-tema
 
     Jag skapade det här projektet för att öva på React och JS.`, 
-    links: ['Live-webbplats', 'Github']}  
+    links: ['Live-webbplats', 'Github']},
+
+    uk: {
+      title: 'Кімнати IKEA',
+      type: 'Мініігри – Вечірки – Соціальна взаємодія – Розваги',
+      status: 'Завершено',
+      date: 'Вересень 2026 → дотепер',
+      group: 'Індивідуальний',
+      duration: 'У процесі',
+      description: `
+Вебсайт із вечірковими мінііграми в стилі IKEA.
+
+Я створив цей проєкт, щоб попрактикуватися з React та JavaScript.`,
+      links: ['Відкрити сайт', 'GitHub']
+    }
   },
 
 gamblingrpg:      { 
@@ -418,7 +684,28 @@ gamblingrpg:      {
     Rolig fakta (för er, inte för mig): Jag blev sjuk sista dagen på grund av sömnbristen och all Red Bull. Det värsta var att jag skulle åka på semester natten därpå. Så jag fick sitta i en bil i åtta timmar...
 
     – Det var värt det :)`, 
-    links: ['Live-webbplats', 'Github']}  
+    links: ['Live-webbplats', 'Github']},
+
+     uk: {
+      type: 'RPG – Вебсайт – Гумор – Make-a-thon – Азартні ігри',
+      status: 'Завершено',
+      date: 'Квітень 2026',
+      group: 'Sophie: Розробка гри (Fullstack) – Thijs та Alaa: Розробка гри (Дизайн) – Thomas: Вебсайт (Backend) – Я: Вебсайт (Frontend та дизайн)',
+      duration: '3,5 дні',
+      description: `
+УВАГА: Цей проєкт насправді є жартом і зовсім не призначений для серйозного сприйняття!
+
+Цей проєкт був створений під час триденного «make-a-thon» разом із чотирма однокласниками. Тема була «Врятуй світ», але ми вирішили піти власним шляхом і натомість створили веселу RPG.
+
+Ми заздалегідь домовилися, що головне — отримати задоволення, а не перемогти. Протягом цих днів я спав лише дві години, випив понад двадцять банок Red Bull і займався багатьма речами, які взагалі не мали стосунку до програмування.
+
+Кінцевий результат виглядав кумедно, а дизайн був далеко не найкращим, але ми отримали величезне задоволення. Тому нас зовсім не здивувало, що в змаганні ми зрештою посіли останнє місце.
+
+Цікавий факт (для тебе, а не для мене): в останній день я захворів через брак сну та Red Bull. Найгірше було те, що тієї ж ночі я мав вирушити у відпустку. Тож мені довелося провести в автомобілі вісім годин...
+
+— Воно того варте :)`,
+      links: ['Відкрити сайт', 'GitHub']
+    }
   },
 
   index: {
@@ -452,6 +739,22 @@ gamblingrpg:      {
 
     Jag har skapat applikationen enbart för eget bruk, så de enda inloggningsuppgifterna är mina egna.`,
       links: []
+    },
+
+    uk: {
+      type: 'Застосунок – Термінал – Календар – Продуктивність',
+      status: 'Завершено та підтримується',
+      group: 'Індивідуальний',
+      duration: '2 дні',
+      description: `
+    Index — це календар у стилі термінала, який я створив для себе. Я помітив, що постійно щось забуваю (особливо дні народження), тому вирішив розробити застосунок, у якому можу записувати свої плани й бачити, на коли їх заплановано.
+
+    Застосунок працює й на телефонах, але не оптимізований для них. Нові записи найзручніше додавати з комп'ютера, але переглядати все можна і з телефона.
+
+    Також у застосунку є список завдань і список бажань (bucket list).
+
+    Я створив цей застосунок лише для себе, тому єдині дані для входу — мої власні.`,
+      links: []
     }
   },
   lgdeck: {
@@ -477,6 +780,18 @@ gamblingrpg:      {
 
     Designen är enkel och baserad på en kortlek.`,
       links: ['Live-webbplats', 'Github']
+    },
+
+    uk: {
+      type: 'Вивчення мов – Флешкартки – Інструмент для практики',
+      status: 'У розробці',
+      group: 'Індивідуальний',
+      duration: 'У процесі',
+      description: `
+    LgDeck — це простий застосунок із флешкартками, який я створив, щоб допомогти собі вивчати та практикувати українську мову. У застосунку користувач може обрати мову, яку хоче практикувати: спочатку додати її алфавіт, а потім слова для тренування за допомогою флешкарток.
+
+    Дизайн простий і натхненний колодою карт.`,
+      links: ['Відкрити сайт', 'GitHub']
     }
   },
 
@@ -491,29 +806,90 @@ gamblingrpg:      {
    these an `sv: '...'` too, next to its `nl: '...'`.)
    -------------------------------------------------------------------------- */
 const I18N_UI = {
-  description: { en: 'Description',      nl: 'Beschrijving', sv: 'Beskrivning'},
-  preview:     { en: 'Preview',          nl: 'Voorbeeld', sv: 'Förhandsvisning'},
-  noPreview:   { en: 'no live preview',  nl: 'geen livevoorbeeld', sv: 'ingen liveförhandsvisning'},
-  iframeBlocked: { en: 'This website can’t be shown here because it blocks embedding. Please check out “Live site” to see the website.',
-                   nl: 'Deze website kan hier niet worden weergegeven omdat insluiten geblokkeerd is. Bekijk “Live website” om de website te zien.',
-                   sv: 'Den här webbplatsen kan inte visas här eftersom den blockerar inbäddning. Kolla in “Live-webbplats” för att se webbplatsen.'},
-  loading:     { en: 'loading…',         nl: 'laden…', sv: 'läser in…'},
-  closeBook:   { en: 'Close book',       nl: 'Boek sluiten', sv: 'Stäng boken'},
-  openSite:    { en: 'Open site',        nl: 'Site openen', sv: 'Öppna webbplatsen'},
+  description: {
+    en: 'Description',
+    nl: 'Beschrijving',
+    sv: 'Beskrivning',
+    uk: 'Опис'
+  },
+  preview: {
+    en: 'Preview',
+    nl: 'Voorbeeld',
+    sv: 'Förhandsvisning',
+    uk: 'Попередній перегляд'
+  },
+  noPreview: {
+    en: 'no live preview',
+    nl: 'geen livevoorbeeld',
+    sv: 'ingen liveförhandsvisning',
+    uk: 'немає попереднього перегляду'
+  },
+  iframeBlocked: {
+    en: 'This website can’t be shown here because it blocks embedding. Please check out “Live site” to see the website.',
+    nl: 'Deze website kan hier niet worden weergegeven omdat insluiten geblokkeerd is. Bekijk “Live website” om de website te zien.',
+    sv: 'Den här webbplatsen kan inte visas här eftersom den blockerar inbäddning. Kolla in “Live-webbplats” för att se webbplatsen.',
+    uk: 'Цей вебсайт неможливо показати тут, оскільки він блокує вбудовування. Натисни «Відкрити сайт», щоб переглянути його.'
+  },
+  loading: {
+    en: 'loading…',
+    nl: 'laden…',
+    sv: 'läser in…',
+    uk: 'завантаження…'
+  },
+  closeBook: {
+    en: 'Close book',
+    nl: 'Boek sluiten',
+    sv: 'Stäng boken',
+    uk: 'Закрити книгу'
+  },
+  openSite: {
+    en: 'Open site',
+    nl: 'Site openen',
+    sv: 'Öppna webbplatsen',
+    uk: 'Відкрити сайт'
+  },
 
-  // labels in front of each field on a project's left page, e.g. "Type:"
-  typeLabel:      { en: 'Type',       nl: 'Type', sv: 'Typ'},
-  writtenInLabel: { en: 'Written in', nl: 'Gebouwd met', sv: 'Teknik'},
-  statusLabel:    { en: 'Status',     nl: 'Status', sv: 'Status'},
-  dateLabel:      { en: 'Date',       nl: 'Datum', sv: 'Datum'},
-  groupLabel:     { en: 'Group',      nl: 'Groep', sv: 'Grupp'},
-  durationLabel:  { en: 'Duration',   nl: 'Duur', sv: 'Varaktighet'},
+  typeLabel: {
+    en: 'Type',
+    nl: 'Type',
+    sv: 'Typ',
+    uk: 'Тип'
+  },
+  writtenInLabel: {
+    en: 'Written in',
+    nl: 'Gebouwd met',
+    sv: 'Teknik',
+    uk: 'Створено за допомогою'
+  },
+  statusLabel: {
+    en: 'Status',
+    nl: 'Status',
+    sv: 'Status',
+    uk: 'Статус'
+  },
+  dateLabel: {
+    en: 'Date',
+    nl: 'Datum',
+    sv: 'Datum',
+    uk: 'Дата'
+  },
+  groupLabel: {
+    en: 'Group',
+    nl: 'Groep',
+    sv: 'Grupp',
+    uk: 'Група'
+  },
+  durationLabel: {
+    en: 'Duration',
+    nl: 'Duur',
+    sv: 'Varaktighet',
+    uk: 'Тривалість'
+  },
 
-  // Shown as the hover tooltip on the language-toggle flag on the drawing:
-  // "language" + a flag emoji, written/picked in that language's own name —
-  // so hovering while the site is in English shows "Language 🇬🇧", hovering
-  // in Dutch shows "Taal 🇳🇱". EDIT THE EMOJI RIGHT HERE to change the flag —
-  // this is the only place it's set. Order is "word, flag"; flip it to
-  // "flag, word" if you'd rather the emoji come first.
-  languageName: { en: 'Toggle language 🇬🇧', nl: 'Taal wisselen 🇳🇱', sv: 'Byt språk 🇸🇪' },
+  languageName: {
+    en: 'Toggle language 🇬🇧',
+    nl: 'Taal wisselen 🇳🇱',
+    sv: 'Byt språk 🇸🇪',
+    uk: 'Змінити мову 🇺🇦'
+  },
 };
